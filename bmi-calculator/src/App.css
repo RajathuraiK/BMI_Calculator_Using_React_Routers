@@ -1,0 +1,96 @@
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  color: #243b55;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.home p {
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+label {
+  font-weight: 600;
+  margin: 12px 0 8px;
+  color: #333;
+}
+
+input {
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2878d0;
+  box-shadow: 0 0 5px rgba(40, 120, 208, 0.3);
+}
+
+button {
+  background: #2878d0;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #15549c;
+  transform: translateY(-2px);
+}
+
+.error {
+  color: #d62828;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.result h2 {
+  font-size: 48px;
+  color: #2878d0;
+  margin: 20px 0;
+}
+
+.result h3 {
+  color: #198754;
+  margin-bottom: 20px;
+}
+
+.result p {
+  margin: 12px;
+  color: #555;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
